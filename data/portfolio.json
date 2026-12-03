@@ -1,0 +1,72 @@
+{
+  "profile": {
+    "name": "Pedro Carballal Redondo",
+    "role": {
+      "en": "Concept Artist & Illustrator",
+      "es": "Concept Artist e Ilustrador"
+    },
+    "location": {
+      "en": "Andalusia, Spain",
+      "es": "Andalucía, España"
+    },
+    "email": "pedrocarballalredondo@gmail.com",
+    "links": {
+      "artstation": "https://www.artstation.com/pett",
+      "linkedin": "https://www.linkedin.com/in/pedro-carballal-redondo-39bb5112a",
+      "instagram": "https://www.instagram.com/pitter_cr",
+      "tiktok": "https://www.tiktok.com/@pittercr"
+    },
+    "availability": {
+      "en": "Open to opportunities",
+      "es": "Disponible para oportunidades"
+    }
+  },
+  "categories": [
+    {
+      "id": "characters",
+      "en": "Characters",
+      "es": "Personajes"
+    },
+    {
+      "id": "environments",
+      "en": "Environments",
+      "es": "Entornos"
+    },
+    {
+      "id": "creatures",
+      "en": "Creatures",
+      "es": "Criaturas"
+    },
+    {
+      "id": "props-vehicles",
+      "en": "Props & Vehicles",
+      "es": "Props y vehículos"
+    },
+    {
+      "id": "fan-art-illustration",
+      "en": "Fan Art & Illustration",
+      "es": "Fan art e ilustración"
+    }
+  ],
+  "projects": [
+    {
+      "id": "masters-project",
+      "title": {
+        "en": "Master's Degree Project",
+        "es": "Proyecto de máster"
+      },
+      "type": {
+        "en": "Academic videogame concept project",
+        "es": "Proyecto académico de concepto para videojuego"
+      },
+      "description": {
+        "en": "An academic concept development project for a monster-hunting videogame. The project explores visual development through character, creature, environment and prop concepts.",
+        "es": "Proyecto académico de desarrollo conceptual para un videojuego de caza de monstruos. Explora el desarrollo visual mediante conceptos de personajes, criaturas, entornos y objetos."
+      },
+      "cover": "",
+      "status": "placeholder",
+      "works": []
+    }
+  ],
+  "works": []
+}
