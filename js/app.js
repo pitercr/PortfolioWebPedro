@@ -95,7 +95,12 @@
       const response = await fetch((location.pathname.includes('/projects/') ? '../' : '') + 'data/portfolio.json');
       if (response.ok) {
         const data = await response.json();
-        galleryItems = data.works || [];
+galleryItems = data.works || [];
+
+const heroImage = $('#hero-image');
+if (heroImage && data.heroImage) {
+  heroImage.src = (location.pathname.includes('/projects/') ? '../' : '') + data.heroImage;
+}
       }
     } catch (e) { console.warn('Portfolio data could not be loaded.', e); }
 
